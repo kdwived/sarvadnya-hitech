@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Verdant Aero Drones</title>
+<title>Sarvadnya Hitech Agri Solutions Private Limited · Agricultural Drones</title>
 <meta name="claude:search" content="A cinematic, scroll-driven 3D product website for an agricultural spraying drone company. A realistic six-rotor spraying drone, built in Three.js, hovers and sprays over a living crop field as the camera follows it through the technology, spraying process, crop applications, specifications and a demo booking form. Deep forest green, off-white and lime, in the style of a premium drone or car launch site.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,8 @@ main,footer{position:relative;z-index:1}
 .nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:28px;padding:calc(14px + env(safe-area-inset-top,0px)) var(--gr) 14px var(--gl);transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
 .nav.on{background:rgba(8,22,14,.66);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);border-color:var(--line)}
 .brand{display:flex;align-items:center;gap:10px;font:800 18px/1 Manrope,sans-serif;letter-spacing:-.02em;text-decoration:none}
-.brand svg{width:28px;height:28px}
+.brand svg{width:28px;height:28px;flex:none}
+.bt{display:flex;flex-direction:column;gap:4px}.bt b{font:800 17px/1 Manrope,sans-serif;letter-spacing:-.01em;text-transform:uppercase}.bt small{font:600 9.5px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 .links{display:flex;gap:26px;margin-left:auto;font-size:14px}
 .links a{position:relative;text-decoration:none;color:var(--mute);transition:color .25s;padding:6px 0}
 .links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--lime);transform:scaleX(0);transform-origin:right;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
@@ -181,7 +182,7 @@ footer a:hover{color:var(--off)}
 .lmark{width:44px;height:44px}
 .lhex{stroke-dasharray:80;stroke-dashoffset:80;animation:draw 1.6s cubic-bezier(.6,0,.2,1) forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
-.lname{margin-top:18px;font:700 13px/1 Inter,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--mute);padding-left:.32em}
+.lname{margin-top:18px;font:700 13px/1.6 Inter,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--mute);padding-left:.32em}
 .lnum{margin-top:34px;font:800 clamp(64px,9vw,104px)/.9 Manrope,sans-serif;letter-spacing:-.05em;font-variant-numeric:tabular-nums;color:var(--off)}
 .lnum small{font-size:.32em;letter-spacing:0;color:var(--lime);margin-left:4px;vertical-align:top}
 .lb{width:100%;height:1px;margin-top:30px;background:var(--line);overflow:hidden}
@@ -227,7 +228,7 @@ footer a:hover{color:var(--off)}
 <div id="loader" role="status" aria-live="polite">
   <div class="lc">
     <svg class="lmark" viewBox="0 0 32 32" fill="none" stroke="#c2f04e" stroke-width="1.4" aria-hidden="true"><path class="lhex" d="M16 3 27 9.5v13L16 29 5 22.5v-13Z"/><path d="M16 9v14M10 13l6 4 6-4" stroke="#f2f1ea"/></svg>
-    <p class="lname">Verdant Aero</p>
+    <p class="lname">Sarvadnya Hitech<br>Agri Solutions Private Limited</p>
     <p class="lnum"><span id="lpct">0</span><small>%</small></p>
     <div class="lb"><i id="lbar"></i></div>
     <p class="lstat" id="lstat">Loading the airframe</p>
@@ -242,9 +243,9 @@ footer a:hover{color:var(--off)}
 <div class="prog" aria-hidden="true"><i id="progI"></i></div>
 <div class="grain" aria-hidden="true"></div>
 <header class="nav" id="nav">
-  <a class="brand" href="#top" aria-label="Verdant Aero home">
+  <a class="brand" href="#top" aria-label="SARVADNYA HITECH AGRI SOLUTIONS PRIVATE LIMITED home">
     <svg viewBox="0 0 32 32" fill="none" stroke="#c2f04e" stroke-width="2"><path d="M16 3 27 9.5v13L16 29 5 22.5v-13Z"/><path d="M16 9v14M10 13l6 4 6-4" stroke="#f2f1ea"/></svg>
-    Verdant Aero
+    <span class="bt"><b>Sarvadnya Hitech</b><small>Agri Solutions Private Limited</small></span>
   </a>
   <nav class="links" aria-label="Sections">
     <a href="#tech">Technology</a><a href="#spray">Spraying</a><a href="#proc">How it works</a><a href="#apps">Applications</a><a href="#specs">Specifications</a>
@@ -397,13 +398,13 @@ footer a:hover{color:var(--off)}
 <footer>
   <div class="fg">
     <div>
-      <a class="brand" href="#top"><svg viewBox="0 0 32 32" fill="none" stroke="#c2f04e" stroke-width="2"><path d="M16 3 27 9.5v13L16 29 5 22.5v-13Z"/><path d="M16 9v14M10 13l6 4 6-4" stroke="#f2f1ea"/></svg>Verdant Aero</a>
+      <a class="brand" href="#top"><svg viewBox="0 0 32 32" fill="none" stroke="#c2f04e" stroke-width="2"><path d="M16 3 27 9.5v13L16 29 5 22.5v-13Z"/><path d="M16 9v14M10 13l6 4 6-4" stroke="#f2f1ea"/></svg><span class="bt"><b>Sarvadnya Hitech</b><small>Agri Solutions Private Limited</small></span></a>
       <p style="color:var(--mute);margin-top:14px;max-width:36ch;font-size:15px">Agricultural drone spraying for crop protection, nutrition and healthier harvests.</p>
     </div>
     <div><h4>Explore</h4><ul><li><a href="#tech">Technology</a></li><li><a href="#spray">Precision spraying</a></li><li><a href="#proc">How it works</a></li><li><a href="#apps">Applications</a></li><li><a href="#specs">Specifications</a></li></ul></div>
-    <div><h4>Contact</h4><ul><li>demo@verdantaero.example</li><li>+91 98000 12345</li><li>Mon to Sat, 9:00 to 18:00</li></ul></div>
+    <div><h4>Contact</h4><ul><li>demo@sarvadnyahitech.example</li><li>+91 98000 12345</li><li>Mon to Sat, 9:00 to 18:00</li></ul></div>
   </div>
-  <div class="fine"><span>© 2026 Verdant Aero. Brand name and contact details are samples, replace before launch.</span><span>Always follow product labels and local regulations for aerial application.</span><span>3D model: <a href="https://sketchfab.com/3d-models/drone-for-agriculturelow-poly-b6220a9a99d349d5aa64c8e7edef3758">Drone For agriculture (Low Poly)</a> by <a href="https://sketchfab.com/bharat1752nagar">Bharat Nagar</a>, licensed under <a href="http://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Textures resized and compressed for the web.</span></div>
+  <div class="fine"><span>© 2026 SARVADNYA HITECH AGRI SOLUTIONS PRIVATE LIMITED. Contact details are samples, replace before launch.</span><span>Always follow product labels and local regulations for aerial application.</span><span>3D model: <a href="https://sketchfab.com/3d-models/drone-for-agriculturelow-poly-b6220a9a99d349d5aa64c8e7edef3758">Drone For agriculture (Low Poly)</a> by <a href="https://sketchfab.com/bharat1752nagar">Bharat Nagar</a>, licensed under <a href="http://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Textures resized and compressed for the web.</span></div>
 </footer>
 
 

@@ -1,4 +1,4 @@
-﻿# Verdant Aero – agricultural drone website
+# SARVADNYA HITECH AGRI SOLUTIONS PRIVATE LIMITED – agricultural drone website
 
 Cinematic, scroll-driven 3D product site built with Three.js and GSAP.
 
